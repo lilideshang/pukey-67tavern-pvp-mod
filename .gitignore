@@ -1,0 +1,10 @@
+*.obj
+*.lib
+*.exp
+*.pdb
+*.dll
+*.log
+*.zip
+steam_state.lua
+steam_tx.*
+steam_rx.*
