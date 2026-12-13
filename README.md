@@ -1,5 +1,7 @@
 # 67 Tavern — Steam Online Multiplayer PvP Mod for *PUKEY: GODDESS SHOT TRICK*
 
+> **Download Pre-Built Release**: Grab `PUKEY_67Tavern_PvP_Public_v1.0.zip` from the [**Releases Page**](https://github.com/lilideshang/pukey-67tavern-pvp-mod/releases/latest) (or on [Nexus Mods](https://www.nexusmods.com/games/drunkengoddessreflux/mods/44)).
+
 An open-source UE4SS C++ + Lua multiplayer mod for **PUKEY: GODDESS SHOT TRICK** (Unreal Engine 5.8.4 Shipping, Steam AppID `4150720`), enabling 2–3 player online Steam Lobby PvP drinking battles, built-in Push-to-Talk voice chat, living framed portraits, and 8 custom trick cards — with strict singleplayer & save-file isolation.
 
 ## Repository Structure
